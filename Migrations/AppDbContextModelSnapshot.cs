@@ -15,7 +15,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261208184635_IlkKurulum";
+    public override string LastMigrationId => "20261212174831_BaslangicVerileri";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -65,6 +65,128 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.HasKey("Id");
 
                 b.ToTable("Kategoriler");
+
+                b.HasData(
+                    new
+                    {
+                        Id = 1,
+                        Ad = "Günlük Hayat"
+                    },
+                    new
+                    {
+                        Id = 2,
+                        Ad = "Renkler"
+                    },
+                    new
+                    {
+                        Id = 3,
+                        Ad = "Sayilar"
+                    },
+                    new
+                    {
+                        Id = 4,
+                        Ad = "Hayvanlar"
+                    },
+                    new
+                    {
+                        Id = 5,
+                        Ad = "Resmi"
+                    },
+                    new
+                    {
+                        Id = 6,
+                        Ad = "Duygular"
+                    },
+                    new
+                    {
+                        Id = 7,
+                        Ad = "Yiyecek ve İçecekler"
+                    },
+                    new
+                    {
+                        Id = 8,
+                        Ad = "Spor ve Aktiviteler"
+                    },
+                    new
+                    {
+                        Id = 9,
+                        Ad = "Ulaşım"
+                    },
+                    new
+                    {
+                        Id = 10,
+                        Ad = "Sağlık ve Vücut"
+                    },
+                    new
+                    {
+                        Id = 11,
+                        Ad = "Eğitim ve Meslekler"
+                    },
+                    new
+                    {
+                        Id = 12,
+                        Ad = "Hobiler ve Eğlence"
+                    },
+                    new
+                    {
+                        Id = 13,
+                        Ad = "Doğa ve Çevre"
+                    },
+                    new
+                    {
+                        Id = 14,
+                        Ad = "Teknoloji ve Bilim"
+                    },
+                    new
+                    {
+                        Id = 15,
+                        Ad = "Sosyal ve Kültürel"
+                    },
+                    new
+                    {
+                        Id = 16,
+                        Ad = "Tatil ve Seyahat"
+                    },
+                    new
+                    {
+                        Id = 17,
+                        Ad = "Alışveriş ve Moda"
+                    },
+                    new
+                    {
+                        Id = 18,
+                        Ad = "Müzik ve Sanat"
+                    },
+                    new
+                    {
+                        Id = 19,
+                        Ad = "Aile ve Arkadaşlar"
+                    },
+                    new
+                    {
+                        Id = 20,
+                        Ad = "Dini ve Manevi"
+                    },
+                    new
+                    {
+                        Id = 21,
+                        Ad = "Hava Durumu"
+                    },
+                    new
+                    {
+                        Id = 22,
+                        Ad = "Zaman ve Tarih"
+                    },
+                    new
+                    {
+                        Id = 23,
+                        Ad = "Ev ve Yaşam"
+                    },
+                    new
+                    {
+                        Id = 24,
+                        Ad = "İş ve Ekonomi"
+                    });
             });
 
         modelBuilder.Entity("IsaretDili.Models.Kelime", b =>
@@ -89,6 +211,155 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.HasIndex("KategoriId");
 
                 b.ToTable("Kelimeler");
+
+                b.HasData(
+                    new
+                    {
+                        Id = 1,
+                        Ad = "Merhaba",
+                        KategoriId = 1,
+                        Video = "merhaba.mp4"
+                    },
+                    new
+                    {
+                        Id = 2,
+                        Ad = "Teşekkürler",
+                        KategoriId = 1,
+                        Video = "tesekkurler.mp4"
+                    },
+                    new
+                    {
+                        Id = 3,
+                        Ad = "Kırmızı",
+                        KategoriId = 2,
+                        Video = "kirmizi.mp4"
+                    },
+                    new
+                    {
+                        Id = 4,
+                        Ad = "Mavi",
+                        KategoriId = 2,
+                        Video = "mavi.mp4"
+                    },
+                    new
+                    {
+                        Id = 5,
+                        Ad = "Bir",
+                        KategoriId = 3,
+                        Video = "bir.mp4"
+                    },
+                    new
+                    {
+                        Id = 6,
+                        Ad = "İki",
+                        KategoriId = 3,
+                        Video = "iki.mp4"
+                    },
+                    new
+                    {
+                        Id = 7,
+                        Ad = "Kedi",
+                        KategoriId = 4,
+                        Video = "kedi.mp4"
+                    },
+                    new
+                    {
+                        Id = 8,
+                        Ad = "Köpek",
+                        KategoriId = 4,
+                        Video = "kopek.mp4"
+                    },
+                    new
+                    {
+                        Id = 9,
+                        Ad = "Daire",
+                        KategoriId = 5,
+                        Video = "daire.mp4"
+                    },
+                    new
+                    {
+                        Id = 10,
+                        Ad = "Üzgün",
+                        KategoriId = 6,
+                        Video = "uzgun.mp4"
+                    },
+                    new
+                    {
+                        Id = 11,
+                        Ad = "Elma",
+                        KategoriId = 7,
+                        Video = "elma.mp4"
+                    },
+                    new
+                    {
+                        Id = 12,
+                        Ad = "Futbol",
+                        KategoriId = 8,
+                        Video = "futbol.mp4"
+                    },
+                    new
+                    {
+                        Id = 13,
+                        Ad = "Araba",
+                        KategoriId = 9,
+                        Video = "araba.mp4"
+                    },
+                    new
+                    {
+                        Id = 14,
+                        Ad = "Baş",
+                        KategoriId = 10,
+                        Video = "bas.mp4"
+                    },
+                    new
+                    {
+                        Id = 15,
+                        Ad = "Öğretmen",
+                        KategoriId = 11,
+                        Video = "ogretmen.mp4"
+                    },
+                    new
+                    {
+                        Id = 16,
+                        Ad = "Resim",
+                        KategoriId = 12,
+                        Video = "resim.mp4"
+                    },
+                    new
+                    {
+                        Id = 17,
+                        Ad = "Ağaç",
+                        KategoriId = 13,
+                        Video = "agac.mp4"
+                    },
+                    new
+                    {
+                        Id = 18,
+                        Ad = "Bilgisayar",
+                        KategoriId = 14,
+                        Video = "bilgisayar.mp4"
+                    },
+                    new
+                    {
+                        Id = 19,
+                        Ad = "Arkadaş",
+                        KategoriId = 19,
+                        Video = "arkadas.mp4"
+                    },
+                    new
+                    {
+                        Id = 20,
+                        Ad = "Cami",
+                        KategoriId = 20,
+                        Video = "cami.mp4"
+                    },
+                    new
+                    {
+                        Id = 21,
+                        Ad = "Güneşli",
+                        KategoriId = 21,
+                        Video = "gunesli.mp4"
+                    });
             });
 
         modelBuilder.Entity("IsaretDili.Models.Kullanici", b =>
