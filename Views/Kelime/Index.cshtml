@@ -1,0 +1,17 @@
+@model List<IsaretDili.Models.Kelime>
+
+<h2>Kelimeler</h2>
+
+<table class="table">
+    <tr>
+        <th>Kelime</th>
+        <th>Kategori</th>
+    </tr>
+    @foreach (var kelime in Model)
+    {
+        <tr>
+            <td>@kelime.Ad</td>
+            <td>@kelime.Kategori?.Ad</td>
+        </tr>
+    }
+</table>

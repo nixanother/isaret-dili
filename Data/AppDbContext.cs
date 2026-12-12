@@ -18,7 +18,7 @@ namespace IsaretDili.Data
             modelBuilder.Entity<Kategori>().HasData(
                 new Kategori { Id = 1, Ad = "Günlük Hayat" },
                 new Kategori { Id = 2, Ad = "Renkler" },
-                new Kategori { Id = 3, Ad = "Sayilar" },
+                new Kategori { Id = 3, Ad = "Sayılar" },
                 new Kategori { Id = 4, Ad = "Hayvanlar" },
                 new Kategori { Id = 5, Ad = "Resmi" },
                 new Kategori { Id = 6, Ad = "Duygular" },
