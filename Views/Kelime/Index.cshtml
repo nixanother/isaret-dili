@@ -1,6 +1,16 @@
 @model List<IsaretDili.Models.Kelime>
+    @{
+    ViewData["Title"] = "Kelimeler";
+}
 
 <h2>Kelimeler</h2>
+<div class="mb-3 d-flex flex-wrap gap-2">
+    <a class="btn btn-outline-primary" asp-action="Index">Tümü</a>
+    @foreach (var kat in ViewBag.Kategoriler)
+    {
+        <a class="btn btn-outline-primary" asp-action="Index" asp-route-kategoriId="@kat.Id">@kat.Ad</a>
+    }
+</div>
 
 <table class="table">
     <tr>

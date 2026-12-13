@@ -13,10 +13,16 @@ namespace IsaretDili.Controllers
             _context = context;
         }
 
-        public IActionResult Index()
-        {
-            var kelimeler = _context.Kelimeler.Include(k => k.Kategori).ToList();
-            return View(kelimeler);
-        }
+        public IActionResult Index(int? kategoriId)
+{
+    var sorgu = _context.Kelimeler.Include(k => k.Kategori).AsQueryable();
+
+    if (kategoriId != null)
+    {
+        sorgu = sorgu.Where(k => k.KategoriId == kategoriId);
+    }
+ViewBag.Kategoriler = _context.Kategoriler.ToList();
+    return View(sorgu.ToList());
+}
     }
 }
